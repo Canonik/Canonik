@@ -7,7 +7,7 @@ Head of Projects @ BAINSA (Bocconi AI & Neuroscience Association).
 
 - **[lat-defuse-rag-repair](https://github.com/Canonik/lat-defuse-rag-repair)**: research prototype studying SAE-based activation interventions for repairing distractor-induced errors in RAG.
   - Based on **The Mechanics of Interference: Defusing Distractors in RAG via Sparse Autoencoder Interventions** (Findings of ACL 2026): https://aclanthology.org/2026.findings-acl.583/
- PRIVATE UNTIL PUBLICATION READY
+ PRIVATE, CURRENTLY UNDER REVIEW
     
 - **[pcen-reconstruction-attacks](https://github.com/Canonik/pcen-reconstruction-attacks)**: edge-only audio classifier with a reconstruction-attack harness on PCEN spectrograms. Bootstrap confidence intervals throughout; the original privacy claim was empirically falsified in the same repository.
   
